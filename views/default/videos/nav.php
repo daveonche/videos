@@ -16,10 +16,6 @@ $tabs = array(
                 'title' => elgg_echo('videos:mostviewed'),
                 'url' => "videos/mostviewed",
          ),
-         'playlist' => array(
-                'title' => elgg_echo('youtube:playlist:tab'),
-                'url' => "videos/playlist",
-         ),
    );
 
 }else{
@@ -46,10 +42,6 @@ $tabs = array(
          'mostviewed' => array(
                 'title' => elgg_echo('videos:mostviewed'),
                 'url' => "videos/mostviewed",
-         ),
-         'playlist' => array(
-                'title' => elgg_echo('youtube:playlist:tab'),
-                'url' => "videos/playlist",
          ),
    );
 }
