@@ -66,10 +66,10 @@ return [
 	'events' => [
 		'register' => [
 			'menu:site' => [
-				\Elgg\Videos\Menus::class => ['site'],
+				'Elgg\\Videos\\Menus::site' => [],
 			],
 			'menu:owner_block' => [
-				\Elgg\Videos\Menus::class => ['ownerBlock'],
+				'Elgg\\Videos\\Menus::ownerBlock' => [],
 			],
 		],
 	],

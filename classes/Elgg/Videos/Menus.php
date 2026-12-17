@@ -14,9 +14,9 @@ class Menus {
 	 *
 	 * @param \Elgg\Event $event 'register', 'menu:site'
 	 *
-	 * @return \ElggMenuItem[]
+	 * @return \Elgg\Menu\MenuItems
 	 */
-	public static function site(\Elgg\Event $event): array {
+	public static function site(\Elgg\Event $event): \Elgg\Menu\MenuItems {
 		$return = $event->getValue();
 
 		$return[] = ElggMenuItem::factory([
@@ -33,9 +33,9 @@ class Menus {
 	 *
 	 * @param \Elgg\Event $event 'register', 'menu:owner_block'
 	 *
-	 * @return \ElggMenuItem[]
+	 * @return \Elgg\Menu\MenuItems
 	 */
-	public static function ownerBlock(\Elgg\Event $event): array {
+	public static function ownerBlock(\Elgg\Event $event): \Elgg\Menu\MenuItems {
 		$entity = $event->getParam('entity');
 		$return = $event->getValue();
 
