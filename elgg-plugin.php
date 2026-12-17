@@ -75,7 +75,7 @@ return [
 	],
 	'widgets' => [
 		[
-			'name' => 'videos',
+			'id' => 'videos',
 			'context' => ['dashboard', 'profile', 'main', 'index'],
 		],
 	],
